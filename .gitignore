@@ -1,0 +1,10 @@
+.env
+.venv/
+.kiro/
+.vscode/
+anime.egg-info/
+
+logs/
+
+__pycache__/
+
